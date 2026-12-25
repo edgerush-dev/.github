@@ -24,14 +24,18 @@ production. A hobby project with no timelines.
 
 ### What works today
 
-- **Protocols:** HTTP/1.1, HTTP/2 and HTTP/3; gRPC; WebSocket; TCP, TLS passthrough and UDP
+- **Protocols:** HTTP/1.1, HTTP/2 and HTTP/3; gRPC and grpc-web; WebSocket; TCP, TLS
+  passthrough and UDP
 - **TLS** on BoringSSL, with mTLS to clients and to backends
 - **Routing:** Gateway API's matching, redirects, rewrites and mirrors
-- **Backends:** load balancing, health checks, timeouts and retries
+- **Responses:** CORS, zstd and gzip compression
+- **Authentication:** JWT, API keys, basic, client certificates and external services
+- **Backends:** load balancing, sticky sessions, health checks, timeouts and retries
 - **Rate limiting:** token bucket, fixed or rolling window; per pod, or shared between
   pods through EdgeRush's own service
 - **Kubernetes:** Ingress and Gateway API from one data plane, set up by the operator
-- **Conformance:** passes Gateway API's core tests for HTTP, gRPC, TLS and TCP routes
+- **Conformance:** passes Gateway API's core tests for HTTP, gRPC, TLS, TCP and UDP
+  routes
 
 ### Get involved
 
